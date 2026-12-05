@@ -8,11 +8,11 @@
 
 ## Проєкт
 
-**TravelApp** — наскрізний консольний застосунок на C#/.NET для обліку туристичних пропозицій (пляжних, екскурсійних і пригодницьких турів), клієнтів, бронювань, LINQ-аналітики та подієвих сповіщень списку очікування.
+**TravelApp** — наскрізний консольний застосунок на C#/.NET для обліку туристичних пропозицій (пляжних, екскурсійних і пригодницьких турів), клієнтів, бронювань, LINQ-аналітики, подієвих сповіщень списку очікування та сучасного моделювання даних (`record`, `record struct`, NRT, pattern matching, індекси та діапазони).
 
 ## Технології
 
-- C#
+- C# 14
 - .NET 10
 - Visual Studio 2026
 - Git
@@ -30,6 +30,7 @@
 | 06 | Generics та колекції .NET | `Labs/Lab06` | виконано |
 | 07 | LINQ та обробка колекцій об'єктів | `Labs/Lab07` | виконано |
 | 08 | Делегати, лямбда-вирази та події в C# | `Labs/Lab08` | виконано |
+| 09 | Сучасні можливості C# для моделювання даних | `Labs/Lab09` | виконано |
 
 ## Запуск
 
@@ -44,4 +45,5 @@ dotnet run --project Labs/Lab05/Source/TravelApp
 dotnet run --project Labs/Lab06/Source/TravelApp
 dotnet run --project Labs/Lab07/Source/TravelApp
 dotnet run --project Labs/Lab08/Source/TravelApp
+dotnet run --project Labs/Lab09/Source/TravelApp
 ```
