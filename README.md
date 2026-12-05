@@ -8,7 +8,7 @@
 
 ## Проєкт
 
-**TravelApp** — наскрізний консольний застосунок на C#/.NET для обліку туристичних пропозицій (пляжних, екскурсійних і пригодницьких турів), клієнтів та туристичних путівок.
+**TravelApp** — наскрізний консольний застосунок на C#/.NET для обліку туристичних пропозицій (пляжних, екскурсійних і пригодницьких турів), клієнтів, бронювань та аналітики турів.
 
 ## Технології
 
@@ -26,6 +26,8 @@
 | 02 | Інкапсуляція та керування станом об'єктів | `Labs/Lab02` | виконано |
 | 03 | Успадкування та поліморфізм | `Labs/Lab03` | виконано |
 | 04 | Інтерфейси та композиція об'єктів | `Labs/Lab04` | виконано |
+| 05 | Узагальнені типи та методи в C# | `Labs/Lab05` | виконано |
+| 06 | Generics та колекції .NET | `Labs/Lab06` | виконано |
 
 ## Запуск
 
@@ -36,4 +38,6 @@ dotnet run --project Labs/Lab01/Source/TravelApp
 dotnet run --project Labs/Lab02/Source/TravelApp
 dotnet run --project Labs/Lab03/Source/TravelApp
 dotnet run --project Labs/Lab04/Source/TravelApp
+dotnet run --project Labs/Lab05/Source/TravelApp
+dotnet run --project Labs/Lab06/Source/TravelApp
 ```
